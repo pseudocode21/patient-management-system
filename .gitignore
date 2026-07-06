@@ -1,0 +1,51 @@
+# Target / Build outputs
+**/target/
+**/out/
+**/build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Maven wrapper jar
+.mvn/wrapper/maven-wrapper.jar
+
+# Log files
+*.log
+**/logs/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment / Sensitive Config Files
+.env
+.env.local
+**/application*.properties
+**/application*.yml
+**/application*.yaml
+
+# Allow committing template/example files
+!**/application*.example
+!**/application*.template
